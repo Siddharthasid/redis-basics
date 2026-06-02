@@ -5,8 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "nodemon --inspect src/api.js",
-    "start": "node src/api.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "subscriber": "nodemon --inspect src/subscriber.js"
   },
   "keywords": [],
   "author": "",
