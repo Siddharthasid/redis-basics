@@ -1,0 +1,27 @@
+POST http://localhost:3000/user/123/json
+Content-Type: application/json
+
+{
+    "name": "John Das",
+    "phone": "6789768734",
+    "email": "john@gmail.com"
+}
+
+###
+
+GET http://localhost:3000/user/123/json
+
+###
+
+POST http://localhost:3000/user/147/hash
+Content-Type: application/json
+
+{
+    "name": "Jpoe Das",
+    "phone": "6789768734",
+    "email": "jpoe@gmail.com"
+}
+
+###
+
+GET http://localhost:3000/user/147/hash

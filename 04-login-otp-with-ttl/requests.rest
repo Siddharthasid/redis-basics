@@ -1,0 +1,20 @@
+POST http://localhost:3000/otp
+Content-Type: application/json
+
+{
+    "phone": "9040778976"
+}
+
+###
+
+POST http://localhost:3000/otp/verify
+Content-Type: application/json
+
+{
+    "phone": "9040778976",
+    "otp": "320933"
+}
+
+###
+
+GET http://localhost:3000/otp/9040778976/ttl

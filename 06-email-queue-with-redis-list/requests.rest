@@ -1,0 +1,16 @@
+POST http://localhost:3000/send-email
+Content-Type: application/json
+
+{
+    "to": "jibon@gmail.con",
+    "subject": "Test Email Subject",
+    "body": "Test email body Content"
+}
+
+###
+
+GET http://localhost:3000/emails/process-one
+
+###
+
+GET http://localhost:3000/emails/queue-length
